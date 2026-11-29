@@ -35,3 +35,11 @@ test('mismatched callback and duplicate reference IDs never submit', async () =>
   await assert.rejects(run(app.creates.generate_acemusic_song.operation.performResume,
     { authData, outputData: { task_id: 't1' }, cleanedRequest: { task_id: 'other' } }), /does not match/);
 });
+
+test('owned asset lookup and reference idea use distinct endpoints', async () => {
+  nock(api).post('/acemusic/assets',{action:'retrieve',id:'owned'}).reply(200,{success:true,data:{id:'owned',type:'midi',status:'available'}});
+  const result=await run(app.creates.get_acemusic_asset.operation.perform,{authData,inputData:{id:'owned'}});
+  assert.equal(result.type,'midi');
+  nock(api).post('/acemusic/audios',body=>body.asset_id==='owned' && body.asset_type==='midi' && body.action==='generate').reply(202,{task_id:'t1'});
+  assert.equal((await run(app.creates.generate_acemusic_song.operation.perform,{authData,inputData:{prompt:'Melody',asset_id:'owned',asset_type:'midi'}})).task_id,'t1');
+});
