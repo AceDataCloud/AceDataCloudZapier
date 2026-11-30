@@ -2,7 +2,8 @@ const chat = require('./send-chat');
 const aceMusic = require('./creates/acemusic');
 const suno = require('./creates/generate-suno-music');
 const retrieveSuno = require('./creates/retrieve-suno-task');
-const mediaActions = ['seedance', 'happyhorse', 'gpt-image', 'nano-banana']
+const searchGoogle = require('./creates/google-search');
+const mediaActions = ['seedance', 'happyhorse', 'gpt-image', 'nano-banana', 'veo', 'seedream', 'wan']
   .flatMap((name) => require(`./creates/${name}`).actions);
 
 const testAuthentication = async (z, bundle) => {
@@ -60,7 +61,7 @@ module.exports = {
   afterResponse: [],
   triggers: {},
   searches: {},
-  creates: { [chat.key]: chat, [suno.key]: suno, [retrieveSuno.key]: retrieveSuno,
+  creates: { [chat.key]: chat, [suno.key]: suno, [retrieveSuno.key]: retrieveSuno, [searchGoogle.key]: searchGoogle,
     ...Object.fromEntries([...mediaActions, ...aceMusic].map((action) => [action.key, action])),
   },
   resources: {},

@@ -6,7 +6,7 @@ Generate Suno music from a Zap, wait for the original task, and pass completed a
 
 ## 1. Install / publication status
 
-**Source preview, version 0.0.1. No Zapier private version, public listing, successful Zap, or billing evidence has been recorded.** The [Zapier App Directory](https://zapier.com/apps) is the eventual official installation channel; this repository is not an installation link. Once an authorized administrator uploads the single Ace Data Cloud app privately, use that exact invitation/version in your account. A public installation link will be added only after approval and a real readback.
+**Source preview 0.0.3.** The current downloadable [author preview](https://github.com/AceDataCloud/AceDataCloudZapier/releases/tag/v0.0.2) is 0.0.2. A Zapier private upload and public listing still require a publisher account and successful Zap validation. The [Zapier App Directory](https://zapier.com/apps) is the eventual official installation channel; this repository is not an installation link. Once an authorized administrator uploads the single Ace Data Cloud app privately, use that exact invitation/version in your account. A public installation link will be added only after approval and a real readback.
 
 | Action in the Ace Data Cloud app | Input | Output |
 | --- | --- | --- |
@@ -24,9 +24,14 @@ Service names appear in native actions and dedicated guides; public keyword disc
 | **Generate GPT Image** / **Retrieve GPT Image Task** | [Image generation; no editing](readme/services/gpt-image.md) |
 | **Generate or Edit Nano Banana Image** / **Retrieve Nano Banana Image Task** | [Generate/edit with reference images](readme/services/nano-banana.md) |
 
+| **Generate Veo Video** / **Retrieve Veo Video Task** | Text, ordered frames and reference image generation |
+| **Generate or Edit Seedream Image** / **Retrieve Seedream Image Task** | Text and optional reference images |
+| **Generate Wan Video** / **Retrieve Wan Video Task** | Text or one reference image |
+| **Search Google** | Web, image, news, map, place and video search |
+
 All actions are in the same source-only app. Private upload, actual Zap results and public discovery are still pending.
 
-All five media model selectors read the current published API catalog. If it cannot be loaded, refresh before running the action; no stale model list is substituted.
+Suno, Seedance, HappyHorse, GPT Image, and Nano Banana load model choices from the published catalog. Veo, Seedream, and Wan show the models supported by their current action definitions.
 
 ## 2. Register / sign in and get the right API token
 
