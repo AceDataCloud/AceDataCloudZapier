@@ -44,9 +44,7 @@ Suno, Seedance, HappyHorse, GPT Image, and Nano Banana load model choices from t
 4. Review **Expiration Time**, **Set Usage Limitation** and **Allowed APIs**. If API restrictions are enabled, include both `/suno/audios` and `/suno/tasks` for this workflow. The chat action needs access to the selected model's Chat Completions, Messages, or Responses API. The read-only connection test cannot prove access to every generation API.
 5. Copy only the raw API token, with no `Bearer ` prefix, quotes or spaces. A `platform-...` management token cannot replace it.
 
-The reused screenshot's name `Dify tutorial` is only an example; enter `Zapier Suno` for this connection.
-
-![Create an independently named token — existing platform tutorial](assets/tutorial/create-api-key-en.png)
+Enter `Zapier Suno` for this connection.
 
 [Current Suno service and pricing](https://platform.acedata.cloud/services/suno?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen) · [Current models](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen). Any trial allowance is whatever your account currently shows. Credits are not USD; use your current package rate. Creating music and the editor's Test button consume Ace balance; Zapier tasks are separately metered.
 

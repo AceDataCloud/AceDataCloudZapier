@@ -14,12 +14,10 @@
 
 1. 打开[Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen)，注册或登录。
 2. 找到 **General application**。通用Key依账号服务权限，专用应用可能限服务。
-3. 复制已有Token，或 **Manage Keys → Create**，取名 `Zapier Seedance`。复用截图中的 Dify tutorial 只是历史示例。
+3. 复制已有Token，或 **Manage Keys → Create**，取名 `Zapier Seedance`。
 4. 检查过期、用量和 **Allowed APIs**，同时允许 `/seedance/videos` 与 `/seedance/tasks`。模型列表连接成功不代表拥有生成/查询权限。
 
 ![脱敏取Key真图](../../assets/tutorial/get-api-key-en.png)
-
-![创建专用Key真图](../../assets/tutorial/create-api-key-en.png)
 
 只复制原始Token，不带Bearer、引号或空格；platform管理令牌不能代替。先核[当前价格](https://platform.acedata.cloud/services/seedance?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen)、实际余额与套餐，试用以账号显示为准；Credits不是美元，Zapier任务费用另计。
 

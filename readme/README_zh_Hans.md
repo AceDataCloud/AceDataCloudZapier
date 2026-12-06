@@ -21,10 +21,6 @@
 4. 检查 **Expiration Time**、**Set Usage Limitation**、**Allowed APIs**。开启 API 限制时，同时允许 `/suno/audios` 和 `/suno/tasks`；聊天另需对应 Chat API 权限。模型列表连接测试成功，不代表拥有所有生成权限。
 5. 只复制原始 Token，不带 `Bearer `、引号或空格。`platform-...` 管理令牌不能代替此 Token。
 
-复用图中的 `Dify tutorial` 只是示例名称，本连接请填写 `Zapier Suno`。
-
-![创建单独 Key，来自现有平台教程](../assets/tutorial/create-api-key-en.png)
-
 查看[当前服务与价格](https://platform.acedata.cloud/services/suno?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen)。体验额度以账号当前显示为准。Credits 不是美元，需按当前套餐换算；Zapier 任务费用另计。
 
 ## 3. 在 Zapier 连接
