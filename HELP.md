@@ -11,8 +11,6 @@ For Suno music generation and same-task recovery, follow the [Suno user guide](R
 
 ![Copy an API key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/2522b2f57210597af2db866445319334a1677a23/_assets/tutorial/get-api-key-en.png)
 
-![Create a separately named key and review its restrictions](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/2522b2f57210597af2db866445319334a1677a23/_assets/tutorial/create-api-key-en.png)
-
 Save the token in Zapier's account connection. Keep it out of prompts, Zap names, screenshots, shared workflows, and support messages. A separately named key lets you rotate or revoke Zapier access independently.
 
 ## Connect and create a response
