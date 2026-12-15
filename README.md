@@ -4,6 +4,8 @@ Generate Suno music from a Zap, wait for the original task, and pass completed a
 
 [简体中文](readme/README_zh_Hans.md) · [User help](HELP.md) · [Publication checklist](PUBLISHING.md)
 
+To generate a song with V6.1, set `model` to `chirp-v6.1`. Choose `chirp-v6.1-wild` for more variation in style and instrumentation.
+
 ## 1. Install / publication status
 
 **Source preview 0.0.3.** The current downloadable [author preview](https://github.com/AceDataCloud/AceDataCloudZapier/releases/tag/v0.0.2) is 0.0.2. A Zapier private upload and public listing still require a publisher account and successful Zap validation. The [Zapier App Directory](https://zapier.com/apps) is the eventual official installation channel; this repository is not an installation link. Once an authorized administrator uploads the single Ace Data Cloud app privately, use that exact invitation/version in your account. A public installation link will be added only after approval and a real readback.
