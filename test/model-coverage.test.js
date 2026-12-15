@@ -11,7 +11,7 @@ const entries = [
   ['generate_seedance_video', '0083b874-4da6-40df-87e3-835b1300c1e8', '/seedance/videos', 9],
   ['generate_happyhorse_video', 'd656e357-50cb-4390-b8c9-67464bc2a2f2', '/happyhorse/videos', 7],
   ['generate_nano_banana_image', '9d8a117e-31ca-4322-a0fd-1771296ec610', '/nano-banana/images', 9],
-  ['generate_suno_music', '09a26295-5972-4392-9318-dcd9b218f90d', '/suno/audios', 10],
+  ['generate_suno_music', '09a26295-5972-4392-9318-dcd9b218f90d', '/suno/audios', 12],
 ];
 const schema = (api, path) => contracts[api].definition.paths[path].post.requestBody.content['application/json'].schema;
 before(() => nock.disableNetConnect());
